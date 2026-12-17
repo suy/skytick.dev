@@ -431,7 +431,6 @@
     "helpTitle": "Beszélsz valamelyik nyelven?",
     "helpBody": "Segíthetsz kódolás nélkül. Menj végig egy fordításon szövegrészenként az angol eredeti mellett, javítsd, ami rosszul hangzik, és hagyd jóvá. Itt név szerint megemlítünk.",
     "reviewAction": "Fordítás ellenőrzése",
-    "dashboardAction": "Hiányzó és elavult szövegek megtekintése",
     "guideAction": "Közreműködői útmutató",
     "banner": "Ezt a fordítást AI vázolta, és anyanyelvi beszélő még nem ellenőrizte.",
     "bannerPartial": "Ezen a nyelven néhány szöveg új vagy megváltozott, és anyanyelvi beszélő még nem ellenőrizte.",

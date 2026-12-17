@@ -19,7 +19,7 @@ Skytick is a calm, private-by-default todo list built on [ATproto](https://atpro
 
 ## Translations
 
-Skytick is available in several languages. The English text is written by hand; the other languages were first drafted with AI and are being checked by native speakers one by one. See which ones are done, missing or outdated on the [translation dashboard](https://i18n.skytick.dev) and on [skytick.dev/translations](https://skytick.dev/translations).
+Skytick is available in several languages. The English text is written by hand; the other languages were first drafted with AI and are being checked by native speakers one by one. See which ones are done on [skytick.dev/translations](https://skytick.dev/translations).
 
 **Speak one of these languages?** You can help without writing code: [review a translation](https://skytick.dev/translations/review) string by string next to English, fix what sounds wrong and approve it. Everyone who checks a language is credited by name. See [Checking translations](CONTRIBUTING.md#checking-translations) for details.
 

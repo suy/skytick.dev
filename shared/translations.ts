@@ -1,7 +1,6 @@
 export const REPO = 'trueberryless/skytick'
 export const REPO_URL = `https://github.com/${REPO}`
-export const SITE_URL = 'https://skytick.dev'
-export const DASHBOARD_URL = 'https://i18n.skytick.dev'
+const SITE_URL = 'https://skytick.dev'
 export const REVIEW_PATH = '/translations/review'
 export const SOURCE_LANGUAGE = 'en'
 

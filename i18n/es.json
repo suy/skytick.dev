@@ -431,7 +431,6 @@
     "helpTitle": "¿Hablas alguno de estos idiomas?",
     "helpBody": "Puedes ayudar sin escribir código. Repasa una traducción cadena por cadena junto al original en inglés, corrige lo que suene mal y apruébala. Te mencionaremos aquí por tu nombre.",
     "reviewAction": "Revisar una traducción",
-    "dashboardAction": "Ver textos que faltan o están desactualizados",
     "guideAction": "Guía de contribución",
     "banner": "Esta traducción se redactó con IA y todavía no la ha revisado un hablante nativo.",
     "bannerPartial": "Parte del texto en este idioma es nuevo o ha cambiado y todavía no lo ha revisado un hablante nativo.",

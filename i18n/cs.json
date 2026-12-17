@@ -431,7 +431,6 @@
     "helpTitle": "Mluvíte některým z těchto jazyků?",
     "helpBody": "Pomoci můžete bez psaní kódu. Projděte překlad řetězec po řetězci vedle anglického originálu, opravte, co zní špatně, a schvalte ho. Uvedeme vás tu jménem.",
     "reviewAction": "Zkontrolovat překlad",
-    "dashboardAction": "Zobrazit chybějící a zastaralé texty",
     "guideAction": "Průvodce přispíváním",
     "banner": "Tento překlad navrhla AI a rodilý mluvčí ho zatím nezkontroloval.",
     "bannerPartial": "Některé texty v tomto jazyce jsou nové nebo se změnily a rodilý mluvčí je zatím nezkontroloval.",

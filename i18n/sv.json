@@ -431,7 +431,6 @@
     "helpTitle": "Talar du något av de här språken?",
     "helpBody": "Du kan hjälpa till utan att skriva någon kod. Gå igenom en översättning sträng för sträng bredvid den engelska originaltexten, rätta det som låter fel och godkänn den. Vi nämner dig här med namn.",
     "reviewAction": "Granska en översättning",
-    "dashboardAction": "Se saknad och föråldrad text",
     "guideAction": "Guide för bidrag",
     "banner": "Den här översättningen har utkastats med AI och har ännu inte granskats av en modersmålstalare.",
     "bannerPartial": "Viss text på det här språket är ny eller ändrad och har ännu inte granskats av en modersmålstalare.",

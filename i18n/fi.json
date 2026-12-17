@@ -431,7 +431,6 @@
     "helpTitle": "Puhutko jotakin näistä kielistä?",
     "helpBody": "Voit auttaa kirjoittamatta koodia. Käy käännös läpi merkkijono kerrallaan englanninkielisen alkuperäisen vierestä, korjaa se, mikä kuulostaa väärältä, ja hyväksy se. Mainitsemme sinut täällä nimeltä.",
     "reviewAction": "Tarkista käännös",
-    "dashboardAction": "Katso puuttuva ja vanhentunut teksti",
     "guideAction": "Osallistumisopas",
     "banner": "Tämä käännös on luonnosteltu tekoälyllä, eikä äidinkielinen puhuja ole vielä tarkistanut sitä.",
     "bannerPartial": "Osa tämän kielen tekstistä on uutta tai muuttunutta, eikä äidinkielinen puhuja ole vielä tarkistanut sitä.",
