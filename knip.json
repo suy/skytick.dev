@@ -13,7 +13,6 @@
     "@vueuse/core",
     "@iconify-json/lucide",
     "vue-tsc",
-    "vitest-environment-nuxt",
-    "nitro"
+    "vitest-environment-nuxt"
   ]
 }
